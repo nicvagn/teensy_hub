@@ -14,7 +14,7 @@
 #define GREEN_KEY KEY_2
 #define YELLOW_KEY KEY_3
 #define BLUE_KEY KEY_4
-#define BLACK_KEY KEY_5
+#define BLACK_KEY KEY_ENTER
 
 
 #define DEBOUNCE_DELAY 50  // milliseconds
